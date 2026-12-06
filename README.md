@@ -48,12 +48,12 @@ Total: **7,868** lines of code across **44** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 1 | 1 | 0 | 0 | 1 | 3 |
-| 90d | 2026-09-06 | 1 | 9 | 0 | 2 | 1 | 48 |
-| last180d | 2026-06-08 | 2 | 10 | 0 | 5 | 1 | 55 |
-| 360d | 2025-12-10 | 5 | 13 | 0 | 15 | 1 | 96 |
-| last720d | 2024-12-15 | 13 | 49 | 0 | 31 | 1 | 395 |
+| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 1 | 1 | 0 | 0 | 0 | 1 |
+| 90d | 2026-09-07 | 1 | 9 | 0 | 2 | 1 | 12 |
+| last180d | 2026-06-09 | 2 | 10 | 0 | 5 | 1 | 55 |
+| 360d | 2025-12-11 | 5 | 13 | 0 | 14 | 1 | 96 |
+| last720d | 2024-12-16 | 13 | 49 | 0 | 31 | 1 | 395 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for systemd-manager-tui lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:32:52Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:20:58Z._
