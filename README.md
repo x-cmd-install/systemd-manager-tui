@@ -38,7 +38,7 @@ Total: **7,868** lines of code across **44** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,608 · **Forks**: 25 · **Open issues**: 32 · **Contributors**: 6
+- **Stars**: 1,607 · **Forks**: 25 · **Open issues**: 32 · **Contributors**: 6
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **7,868** lines of code across **44** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 0 | 1 | 0 | 0 | 0 | 1 |
-| 90d | 2026-09-13 | 1 | 6 | 0 | 2 | 1 | 12 |
-| last180d | 2026-06-15 | 2 | 10 | 0 | 5 | 1 | 55 |
-| 360d | 2025-12-17 | 5 | 13 | 0 | 12 | 1 | 96 |
-| last720d | 2024-12-22 | 13 | 49 | 0 | 31 | 1 | 395 |
+| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 0 | 1 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-14 | 1 | 6 | 0 | 2 | 1 | 12 |
+| last180d | 2026-06-16 | 2 | 10 | 0 | 5 | 1 | 55 |
+| 360d | 2025-12-18 | 5 | 13 | 0 | 12 | 1 | 96 |
+| last720d | 2024-12-23 | 13 | 49 | 0 | 31 | 1 | 395 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for systemd-manager-tui lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:48:59Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:23:56Z._
