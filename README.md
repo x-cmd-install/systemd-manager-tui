@@ -48,12 +48,12 @@ Total: **7,868** lines of code across **44** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 1 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 1 | 6 | 0 | 2 | 1 | 12 |
-| last180d | 2026-06-17 | 2 | 10 | 0 | 5 | 1 | 55 |
-| 360d | 2025-12-19 | 5 | 13 | 0 | 12 | 1 | 96 |
-| last720d | 2024-12-24 | 13 | 49 | 0 | 31 | 1 | 395 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-16 | 1 | 6 | 0 | 2 | 1 | 12 |
+| last180d | 2026-06-18 | 2 | 10 | 0 | 5 | 1 | 55 |
+| 360d | 2025-12-20 | 5 | 13 | 0 | 12 | 1 | 96 |
+| last720d | 2024-12-25 | 13 | 49 | 0 | 31 | 1 | 395 |
 
 ## Release assets
 
@@ -65,6 +65,14 @@ Total: **7,868** lines of code across **44** files in the top 5 languages.
 | [systemd-manager-tui_1.3.0_amd64.deb](https://github.com/matheus-git/systemd-manager-tui/releases/download/v1.3.0/systemd-manager-tui_1.3.0_amd64.deb) | 2.0 MiB | `runtime/deb/amd64` |
 | [systemd-manager-tui_1.3.0_arm64.deb](https://github.com/matheus-git/systemd-manager-tui/releases/download/v1.3.0/systemd-manager-tui_1.3.0_arm64.deb) | 2.0 MiB | `runtime/deb/arm64` |
 
+## Distribution status
+
+Reported by **7** distros on [repology.org](https://repology.org/project/systemd-manager-tui). **4** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `1.3.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for systemd-manager-tui lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `systemd-manager-tui` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -74,4 +82,4 @@ Install metadata for systemd-manager-tui lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T13:53:52Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:29:12Z._
