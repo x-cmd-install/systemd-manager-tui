@@ -82,3 +82,27 @@
     - vuimuich@quantentunnel.de
   licenses:
     - MIT
+- repo: vaur
+  srcname: systemd-manager-tui
+  binname: systemd-manager-tui
+  visiblename: systemd-manager-tui
+  version: 1.3.0
+  origversion: 1.3.0-1
+  status: newest
+  summary: A TUI for managing systemd services
+  maintainers:
+    - matheus-git@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: systemd-manager-tui-bin
+  binname: systemd-manager-tui-bin
+  visiblename: systemd-manager-tui-bin
+  version: 1.3.0
+  origversion: 1.3.0-1
+  status: newest
+  summary: A TUI application for managing systemd services
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
